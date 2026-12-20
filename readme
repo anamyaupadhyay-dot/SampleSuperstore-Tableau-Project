@@ -1,0 +1,57 @@
+# Superstore Total Orders Analysis: South vs West (Tableau)
+
+An interactive Tableau dashboard that compares two regions of the Sample Superstore dataset side by side. The user picks any region for each side, and the KPIs, map, trend line and bar chart update together.
+
+**Live dashboard:** [add your Tableau Public link here]
+
+## Objective
+Help management compare the performance of two regions and see where one region is stronger or weaker, so they can decide what to improve.
+
+## Dataset
+Sample Superstore (Orders table): Region, State/Province, Sub-Category, Order Date, Sales, Profit, Quantity and Discount.
+
+## Dashboard Features
+- **Region selectors:** `Primary Region` and `Secondary Region` parameters (currently South and West)
+- **Dynamic measure and dimension:** `Change Measures` and `Change Dimensions` parameters control what the bar chart shows (shown here: Total Orders by Sub-Category)
+- **KPI strip for each region:** Average Profit, Avg. Discount, Profit, Quantity, Total Customers, Total Orders, Total Products and Total Sales
+- **Filled map** of each region's states, coloured by the selected measure
+- **Line chart** of orders over time, with an average line and a standard deviation band to spot unusually high or low months
+- **Bar chart** of the selected measure by the selected dimension
+
+## Results (South vs West)
+| Metric | South | West |
+|---|---|---|
+| Total Sales | 391,722 | 739,814 |
+| Profit | 46,749 | 110,799 |
+| Average Profit | 29 | 34 |
+| Avg. Discount | 14.73% | 10.89% |
+| Quantity | 6,209 | 12,466 |
+| Total Customers | 512 | 686 |
+| Total Orders | 822 | 1,635 |
+| Total Products | 1,057 | 1,509 |
+
+## Key Insights
+- West's sales are about **89% higher** than South's, and it has roughly twice as many orders (1,635 vs 822).
+- West's profit is about **2.4 times** South's, while its customer base is only about 34% larger, so West customers order more often.
+- South gives a higher average discount (14.73% vs 10.89%) and earns a lower profit, so discounting is worth reviewing there.
+- Binders and Paper are the top sub-categories by orders in both regions, so the product mix is similar. The gap is mainly volume.
+- West's monthly orders are higher and swing more, with a few peaks well above the average band.
+
+## Suggested Actions
+- Review discount levels in South, especially on high-volume sub-categories.
+- Run campaigns to grow the number of customers and repeat orders in South.
+- Use West's top months to plan promotions and stock levels.
+
+## How to Use
+1. Open the dashboard link.
+2. Choose a region in the Primary and Secondary dropdowns.
+3. Change the measure and dimension to explore other views.
+
+## Screenshot
+![Dashboard](screenshots/dashboard.png)
+
+## Tools
+Tableau Public
+
+## Author
+Anamya Upadhyay
